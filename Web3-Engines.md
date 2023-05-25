@@ -2,6 +2,8 @@
 1. Web3Block
 2. Web3Transaction
 
+Both this engines only fetch data from node and push to an attached MV
+
 ### Web3Block
 ```sql
 CREATE TABLE {database}.{table_name}
