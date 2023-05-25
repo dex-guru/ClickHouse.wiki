@@ -40,8 +40,6 @@ Settings:
 - polling_delay - interval between new block's checking
 
 
-### Web3Transaction Poller
-
 
 ### How to build
 [Clickhouse doc](https://clickhouse.com/docs/en/development/build)
