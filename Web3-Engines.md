@@ -38,5 +38,6 @@ Settings:
 - polling_delay - interval between new block's checking
 
 
+### Web3Transaction Poller
 
 
